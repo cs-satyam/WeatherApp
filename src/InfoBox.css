@@ -1,0 +1,36 @@
+/*
+.InfoBox {
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  padding: 20px;
+  border-radius: 12px;
+  color: white;
+  max-width: 500px;
+  margin: 30px auto;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.25);
+  animation: fadeIn 0.8s ease-out;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.InfoBox h1 {
+  font-size: 1.6rem;
+  margin-bottom: 10px;
+}
+
+.InfoBox p {
+  font-size: 1.1rem;
+  margin: 6px 0;
+}
+
+/* Fade-in animation 
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+*/
