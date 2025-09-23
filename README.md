@@ -1,12 +1,98 @@
-# React + Vite
+# Weather App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple weather application built with **React** and **Vite** that fetches real-time weather data from the [OpenWeatherMap API](https://openweathermap.org/api). This app demonstrates modern React features like hooks and component-based architecture, along with Vite’s fast development environment.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## Features
 
-## Expanding the ESLint configuration
+* Search weather by city
+* Display current temperature, weather condition, and location
+* Responsive and minimal design
+* Fast refresh and HMR using Vite
+* ESLint setup for clean and maintainable code
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## Tech Stack
+
+* **React** – Frontend library
+* **Vite** – Development build tool
+* **Fetch API** – For calling OpenWeatherMap API
+* **ESLint** – Code linting
+* (Optional) **TailwindCSS / CSS Modules** – Styling
+
+---
+
+## Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/your-username/weather-app.git
+cd weather-app
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Set up API key
+
+Create a `.env` file in the root directory:
+
+```
+VITE_WEATHER_API_KEY=your_openweathermap_api_key
+```
+
+> Make sure to replace `your_openweathermap_api_key` with your actual API key.
+
+### 4. Run the development server
+
+```bash
+npm run dev
+```
+
+Open `http://localhost:5173` in your browser to see the app.
+
+### 5. Build for production
+
+```bash
+npm run build
+```
+
+---
+
+## Project Structure
+
+```
+weather-app/
+├─ public/
+├─ src/
+│  ├─ api/
+│  │  └─ weatherApi.js
+│  ├─ components/
+│  │  └─ WeatherCard.jsx
+│  ├─ App.jsx
+│  └─ main.jsx
+├─ .eslintrc.js
+├─ index.html
+├─ package.json
+└─ vite.config.js
+```
+
+---
+
+## Usage
+
+* Type a city name in the search box
+* Press Enter or click the search button
+* View current weather, temperature, and description
+
+---
+
+## License
+
+This project is licensed under the MIT License.
